@@ -1,0 +1,42 @@
+O objetivo deste trabalho é desenvolver uma versão simplificada do jogo Campo Minado utilizando a linguagem C.
+
+O programa deverá trabalhar com matrizes para representar o tabuleiro do jogo, utilizando também estruturas de repetição, condições e vetores conforme visto na disciplina.
+
+Diferente da versão tradicional, o tabuleiro e as posições das minas serão definidos no início da execução do programa, de forma que o aluno leia as posições onde as minas deverão ser colocadas. Assim, não haverá sorteio automático.
+
+Regras do Jogo
+
+✔️ O tabuleiro será uma matriz quadrada de tamanho definido pelo aluno (mínimo 5x5 e máximo 100x100).
+✔️ Se o tamanho do tabuleiro for inválido o jogo nem deve começar.
+✔️ Se houverem mais minas que a posições no tabuleiro o jogo nem deve começar.
+No início do programa, o usuário informará:
+✔️ O tamanho do tabuleiro (ex.: 8 para um tabuleiro 8x8).
+✔️ A quantidade de minas.
+✔️ A posição deve ser válida
+✔️ As posições das minas (coordenadas linha e coluna).
+✔️ O jogo inicia com todas as posições “escondidas”.
+✔️ O jogador, em cada jogada, deverá informar uma posição (linha, coluna) que deseja revelar.
+✔️ Se o jogador informar uma posição inválida, dizer que a posição foi inválida e seguir com o jogo.
+✔️ Se a posição escolhida contiver uma mina → Game Over (o jogador perde).
+✔️ Se a posição não contiver mina → o programa deve mostrar quantas minas existem nas casas vizinhas (horizontal, vertical e diagonais).
+O jogo termina quando:
+✔️ O jogador revelar todas as casas sem minas (vitória), ou
+✔️ Escolher uma casa com mina (derrota).
+✔️ Antes de cada jogada deverá ser impresso todo o tabuleiro. Para as posições ainda não reveladas ou com minas mostrar o símbolo O e para as posições já reveladas deverá ser mostrado um X.
+❓️ Posições nos limites da matriz podem não ter todas as vizinhanças. 
+
+Dicas
+
+✔️ Para limpar a tela use os comandos getchar();  e system("cls");
+✔️ Na matriz use números para representar o tipo de cada posição. Por exemplo, 0 - Posição não revelada (não foi escolhida pelo jogador ainda) e não tem minna; -1 - Posição com mina, se escolher essa perde; e 1 - posição revelada (foi escolhida pelo jogador) e não tem mina.
+👀 Para ganhar checar se tem apenas posições com 1 e -1, ou seja, revelei todas e não cai numa mina.
+👀 Se precisar terminar o programa antes da hora use comandos como ‘return;’.
+
+Critérios de Avaliação
+
+👀 Funcionalidade → se o jogo segue as regras propostas.
+✔️ Uso de matrizes e vetores → implementação correta dos conceitos.
+✔️ Estrutura do código → clareza, indentação e organização.
+✔️ Tratamento de erros → evitar jogadas inválidas (ex.: escolher casa fora do tabuleiro) ou tamanho de tabuleiro inválido.
+
+
